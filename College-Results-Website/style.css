@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    color: white;
+
+    background:
+      linear-gradient(135deg,
+      rgba(10, 15, 45, 0.95),
+      rgba(34, 20, 85, 0.88)),
+      url("https://images.unsplash.com/photo-1497366754035-f200968a6e72");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+header h2 {
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #c9d6ff;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 25px;
+}
+
+.card {
+    width: 100%;
+    max-width: 470px;
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+
+    backdrop-filter: blur(18px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+
+    animation: appear 0.6s ease;
+}
+
+.card h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #cbd5ff;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255,255,255,0.95);
+}
+
+input:focus {
+    border: 2px solid #8b7cff;
+    box-shadow: 0 0 10px #8b7cff;
+}
+
+button {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #6655ed, #a34eea);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(130, 90, 255, 0.5);
+}
+
+.secondary {
+    background: #334155;
+}
+
+.hidden {
+    display: none;
+}
+
+#resultDisplay {
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+.marksheet {
+    background: white;
+    color: #172554;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.marksheet h2 {
+    text-align: center;
+    color: #4338ca;
+}
+
+.marksheet table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.marksheet td, .marksheet th {
+    border: 1px solid #ccc;
+    padding: 9px;
+    text-align: center;
+}
+
+.total {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #cbd5ff;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 500px) {
+    .card {
+        padding: 22px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+}

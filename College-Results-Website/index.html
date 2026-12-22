@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Results Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🎓 COLLEGE RESULTS PORTAL</h2>
+        <p>Student Examination Results</p>
+    </header>
+
+    <main class="container">
+
+        <!-- ADMIN MARKS ENTRY -->
+        <section id="adminPage" class="card">
+            <h1>Enter Student Marks</h1>
+            <p class="subtitle">Admin Marks Entry Panel</p>
+
+            <form id="marksForm">
+
+                <label>Roll Number</label>
+                <input type="text" id="adminRoll"
+                    placeholder="Enter numerical roll number"
+                    inputmode="numeric"
+                    pattern="[0-9]+" required>
+
+                <label>Student Name</label>
+                <input type="text" id="studentName"
+                    placeholder="Enter student name" required>
+
+                <label>Subject 1</label>
+                <input type="number" id="m1" min="0" max="100" required>
+
+                <label>Subject 2</label>
+                <input type="number" id="m2" min="0" max="100" required>
+
+                <label>Subject 3</label>
+                <input type="number" id="m3" min="0" max="100" required>
+
+                <label>Subject 4</label>
+                <input type="number" id="m4" min="0" max="100" required>
+
+                <label>Subject 5</label>
+                <input type="number" id="m5" min="0" max="100" required>
+
+                <button type="submit">Submit Marks</button>
+            </form>
+        </section>
+
+        <!-- STUDENT RESULTS LOGIN -->
+        <section id="studentPage" class="card hidden">
+            <h1>Check Your Results</h1>
+            <p class="subtitle">Enter your Roll Number to view marks</p>
+
+            <form id="resultForm">
+                <label>Roll Number</label>
+                <input type="text" id="searchRoll"
+                    placeholder="Enter your Roll Number"
+                    inputmode="numeric"
+                    pattern="[0-9]+" required>
+
+                <button type="submit">View Results</button>
+            </form>
+
+            <div id="resultDisplay"></div>
+
+            <button class="secondary" id="adminBack">
+                Back to Admin
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 College Results Portal | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
